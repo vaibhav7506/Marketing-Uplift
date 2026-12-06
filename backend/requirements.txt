@@ -1,0 +1,8 @@
+fastapi
+uvicorn
+pandas
+numpy
+dowhy
+scikit-learn
+causalml
+scikit-optimize
